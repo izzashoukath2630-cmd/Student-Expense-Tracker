@@ -1,0 +1,34 @@
+SMARTSPEND – PROJECT PROGRESS RECORD
+Course: DBTE7556 – Introduction to Python Programming
+Assessment: CA4 – Python Application Project and Viva Voce
+Project: SmartSpend – Student Expense Tracker
+
+PHASE 1 – PROBLEM AND REQUIREMENTS (29 November 2026)
+- Selected the problem of helping university students record daily expenses and monitor a monthly budget.
+- Identified student name, student ID, monthly budget, expense name, category and amount as inputs.
+- Planned expense history, total spending, remaining balance and budget status as outputs.
+- Designed the ExpenseTracker class and Gradio interface requirements.
+Evidence: SmartSpend_Requirements_Sheet.pdf
+
+PHASE 2 – IMPLEMENTATION AND TESTING (2 December 2026)
+- Developed the ExpenseTracker class using a tuple for student details and a list of expense dictionaries.
+- Added methods to record expenses, calculate total spending and calculate remaining budget.
+- Recorded normal, invalid-input, corrected-input and boundary-value tests.
+Evidence: SmartSpend_Test_Log_Final.txt and SmartSpend.py
+
+PHASE 3 – GRADIO AND FILE STORAGE (4 December 2026)
+- Prepared a Gradio interface for student details, expense entry, expense history and monthly summary.
+- Added JSON save and load functions using student ID as the record key.
+- Prepared a sample JSON record.
+Action before submission: Run the app locally, capture a labelled screenshot, save a record, restart the app and load the same record. Add the actual result to the report.
+
+PHASE 4 – FINAL REPORT (7 December 2026)
+- Prepared the final report draft, final code, README/run instructions, sample JSON file, test log and progress record.
+- Add student details, GitHub URL and Gradio screenshot before LMS upload.
+
+PHASE 5 – PRESENTATION AND VIVA (9 December 2026)
+- Prepare to demonstrate one successful expense entry and one corrected invalid entry.
+- Revise class, tuple, list, dictionary, functions, exception handling, Gradio and JSON storage.
+
+AI TOOL DECLARATION
+ChatGPT was used as an AI support tool to help organise the project structure, explain Python/Gradio concepts, draft code and prepare documentation. The student should review, run, understand and verify the code and follow the instructor’s AI-use requirements.
