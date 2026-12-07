@@ -1,0 +1,32 @@
+SMARTSPEND - TEST LOG
+Project: SmartSpend – Student Expense Tracker
+
+TEST 1 - Normal input
+Input: Student ID STU1001; budget AED 100; Lunch / Food / AED 40.
+Expected: Expense accepted; total spending AED 40.00.
+Actual: Expense accepted; total spending AED 40.00.
+Status: PASS
+
+TEST 2 - Invalid entry handled with try/except, then corrected
+First amount entered: "ten".
+Expected: Invalid numeric input is handled; invalid item is not added and previous expenses remain.
+Correction: Enter "10" and run the entry again.
+Expected after correction: Bus fare is added once.
+Actual: Invalid input was rejected; corrected AED 10 expense was added once.
+Status: PASS
+
+TEST 3 - Boundary value
+Input: Budget AED 100; expenses AED 40 + AED 10 + AED 50.
+Expected: Total AED 100.00; remaining balance AED 0.00; status "Budget fully used".
+Actual: Total AED 100.00; remaining balance AED 0.00; status "Budget fully used".
+Status: PASS
+
+ACTUAL CORE-LOGIC OUTPUT
+1. Lunch | Food | AED 40.00
+2. Bus fare | Transport | AED 10.00
+3. Study materials | Study | AED 50.00
+Total spending: AED 100.00
+Remaining budget: AED 0.00
+Budget status: Budget fully used
+
+NOTE: These tests document the core Python calculation and validation checks. Before final submission, run the Gradio interface locally, capture a screenshot, save a record, restart the app and load the same record. Record the actual result; do not mark the interface restart test as passed unless completed.
