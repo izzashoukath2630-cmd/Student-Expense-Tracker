@@ -1,0 +1,24 @@
+{
+    "STU1001": {
+        "student_name": "Aisha",
+        "student_id": "STU1001",
+        "monthly_budget": 100.0,
+        "expenses": [
+            {
+                "expense_name": "Lunch",
+                "category": "Food",
+                "amount": 40.0
+            },
+            {
+                "expense_name": "Bus fare",
+                "category": "Transport",
+                "amount": 10.0
+            },
+            {
+                "expense_name": "Study materials",
+                "category": "Study",
+                "amount": 50.0
+            }
+        ]
+    }
+}
